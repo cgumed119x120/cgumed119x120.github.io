@@ -231,3 +231,9 @@ body:has(#cue.stop:not([hidden])) #tc [data-k=b]:not(.on){background:radial-grad
 .tri{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:10px}.tri .card.ch{display:flex;flex-direction:column;align-items:flex-start;gap:3px}.tri .card.ch .shape{align-self:center;height:84px;width:100%}.tri .nd{color:#e6e9ec;font-weight:700}.touch .tri .card.ch .shape{height:58px}.touch .lcd{padding:5px 16px;margin-bottom:7px}.touch .lcd>b{font-size:40px}.touch .lcd strong{font-size:16px}.touch .lcd small{font-size:12px}
 @media(orientation:portrait) and (max-width:760px){.tri{grid-template-columns:1fr}}
 @media(max-height:350px) and (orientation:landscape){.touch .home{width:min(560px,76vw)}.touch .home nav{grid-template-columns:repeat(3,1fr)}}
+/* 駕照勳章和自己的名字 */
+.lm{display:inline-block;width:1.5em;height:1.5em;margin:-.3em 0 -.3em .32em;vertical-align:middle;overflow:visible;flex:none;filter:drop-shadow(0 1px 1px rgba(0,0,0,.45))}.lm text{font:700 17px/1 "Barlow Condensed","Arial Narrow",sans-serif;text-shadow:none}.lmS text{font-size:15px}.lcd .lm{width:62px;height:62px;margin:0}.touch .lcd .lm{width:46px;height:46px}
+.who{display:inline-flex;align-items:center;min-width:0;font-size:17px;flex:0 1 auto;text-shadow:0 1px 6px rgba(0,0,0,.7)}.who b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:9em}.who .lm{width:28px;height:28px;margin:0 0 0 7px}.touch .who{font-size:15px}.touch .tb .who b{max-width:5em}.touch .tb .who .lm{width:25px;height:25px}
+#board span .lm,#near .lm,#tags .lm{width:1.35em;height:1.35em}
+@media(orientation:portrait) and (max-width:760px),(max-width:740px){.top.tb .who b{display:none}.top .who b{max-width:6em}}
+.got-lic{display:flex;align-items:center;gap:14px;font-size:20px;margin:6px 0}.got-lic .lm{width:64px;height:64px;margin:0}.touch .got-lic .lm{width:52px;height:52px}
