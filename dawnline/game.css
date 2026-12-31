@@ -172,3 +172,17 @@ body:has(#cue.stop:not([hidden])) #tc [data-k=b]:not(.on){background:radial-grad
 
 /* 甩尾補氮氣時發亮 */
 #nit{transition:filter .15s,box-shadow .15s}body.nfill #nit{filter:brightness(1.5) saturate(1.3);box-shadow:0 0 10px #6fc0ff}body.nfill #tc [data-k=n]::before{filter:brightness(1.5) drop-shadow(0 0 5px #6fc0ff)}body.nfill #nl{color:#8fd0ff}
+
+/* 主要按鈕固定在面板底部，不用滑到最下面才找得到 */
+.foot{position:sticky;bottom:-24px;margin:20px -28px -24px;padding:12px 28px 14px;background:linear-gradient(180deg,rgba(17,20,24,0),rgb(17,20,24) 18%);z-index:2}
+.touch .foot{bottom:calc(-1*(var(--b) + 10px));margin:10px -20px calc(-1*(var(--b) + 10px)) calc(-1*var(--l));padding:14px 20px calc(var(--b) + 4px) var(--l)}
+.touch .strip{display:flex!important;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y}.touch .strip .card{flex:0 0 200px;min-height:0}.touch .panel:not(.wide) .strip .card{flex-basis:150px}
+.tyb{display:flex;justify-content:space-between;align-items:center;gap:20px;min-width:min(300px,100%);margin:4px 0 6px;font-weight:700}.tyb span{color:#ffb05c;font-size:14px}
+.touch input.code{width:132px}.touch input.code::placeholder{letter-spacing:normal}
+/* 手機：車損、分數、提示、起跑燈不要疊在一起 */
+.touch.hurt #dl{justify-self:center;background:rgba(12,13,14,.66);border-radius:4px;padding:1px 8px;color:#ffc9be}
+.touch.hurt #score{top:calc(var(--t) + 78px)}.touch.hurt:has(#score:not([hidden])) :is(#cue,#coach){top:calc(var(--t) + 110px)}.touch.hurt:not(:has(#score:not([hidden]))) :is(#cue,#coach){top:calc(var(--t) + 82px)}
+.touch #coach{max-width:min(560px,62vw)}.touch:has(#coach:not([hidden])) #lamps{top:39%}
+.touch #goal{max-width:max(200px,23vw);white-space:normal}
+.touch.hurt #big{margin-top:26px}
+.touch input.code{width:116px;font-size:22px}.touch input.code~button,.touch .row:has(input.code) button{white-space:nowrap;padding-inline:12px}
