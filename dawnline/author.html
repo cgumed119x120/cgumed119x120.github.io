@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-mod="author">
+<head>
+<meta charset="utf-8">
+<title>破曉線 作者版</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#16181a">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Noto+Sans+TC:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="game.css">
+<link rel="manifest" href="author.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud" hidden>
+  <div id="tl"><div id="time">0:00.00</div><div id="lap"></div><div id="goal"></div></div>
+  <div id="pos"><b id="posn">1</b><span id="posof">/ 8</span></div>
+  <div id="board"></div>
+  <div id="score" hidden></div>
+  <div id="big"></div><div id="extra"></div><div id="wrong" hidden>方向錯誤</div>
+  <div id="coach" hidden></div><div id="cue" hidden></div>
+  <canvas id="map" width="380" height="300"></canvas>
+  <div id="dash"><div id="gear">N</div><div id="sp"><b id="spd">0</b><span>km/h</span></div><div class="bar"><i id="rpm"></i></div><div class="bar n"><i id="nit"></i></div><span id="nl">氮氣</span><div class="bar d"><i id="dmg"></i></div><span id="dl">車況良好</span></div>
+</div>
+<main id="ui"></main>
+<div id="fade"><div><h1>破曉線</h1><p id="ftxt">載入中</p><div class="bar"><i id="fbar"></i></div><p id="ftip"></p></div></div>
+<div id="toast" role="status"></div>
+<!--
+多人連線使用 Trystero（MIT）
+Copyright (c) 2021 Dan Motzenbecker
+
+Permission is hereby granted, free of charge, to any person
+obtaining a copy of this software and associated documentation
+files (the "Software"), to deal in the Software without
+restriction, including without limitation the rights to use,
+copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+-->
+<script>window.__url=p=>p;window.__get=p=>fetch(p);</script>
+<script src="game.js"></script>
+</body>
+</html>
