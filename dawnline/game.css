@@ -232,9 +232,11 @@ body:has(#cue.stop:not([hidden])) #tc [data-k=b]:not(.on){background:radial-grad
 @media(orientation:portrait) and (max-width:760px){.tri{grid-template-columns:1fr}}
 @media(max-height:350px) and (orientation:landscape){.touch .home{width:min(560px,76vw)}.touch .home nav{grid-template-columns:repeat(3,1fr)}}
 /* 駕照勳章和自己的名字 */
-.lm{display:inline-block;width:1.5em;height:1.5em;margin:-.3em 0 -.3em .32em;vertical-align:middle;overflow:visible;flex:none;filter:drop-shadow(0 1px 1px rgba(0,0,0,.45))}.lm text{font:700 17px/1 "Barlow Condensed","Arial Narrow",sans-serif;text-shadow:none}.lmS text{font-size:15px}.lcd .lm{width:62px;height:62px;margin:0}.touch .lcd .lm{width:46px;height:46px}
+.lm{display:inline-block;width:1.5em;height:1.5em;margin:-.3em 0 -.3em .32em;vertical-align:middle;overflow:visible;flex:none}.lcd .lm{width:62px;height:62px;margin:0}.touch .lcd .lm{width:46px;height:46px}
 .who{display:inline-flex;align-items:center;min-width:0;font-size:17px;flex:0 1 auto;text-shadow:0 1px 6px rgba(0,0,0,.7)}.who b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:9em}.who .lm{width:28px;height:28px;margin:0 0 0 7px}.touch .who{font-size:15px}.touch .tb .who b{max-width:5em}.touch .tb .who .lm{width:25px;height:25px}
 #board span .lm,#near .lm,#tags .lm{width:1.35em;height:1.35em}
 @media(orientation:portrait) and (max-width:760px),(max-width:740px){.top.tb .who b{display:none}.top .who b{max-width:6em}}
 .got-lic{display:flex;align-items:center;gap:14px;font-size:20px;margin:6px 0}.got-lic .lm{width:64px;height:64px;margin:0}.touch .got-lic .lm{width:52px;height:52px}
 .lob .ln{display:flex;align-items:center;gap:8px}.lob .ln .seg{flex:1;min-width:0}.lob .ln .mn{flex:none;white-space:nowrap}.touch .lob .ln .mn{padding:6px 10px;font-size:14px}.touch .lob .ln .seg button{padding-inline:4px}
+.lm{width:1.75em;height:1.75em;margin-block:-.45em}.who .lm{width:33px;height:33px}.touch .tb .who .lm{width:30px;height:30px}#board span .lm,#near .lm,#tags .lm{width:1.65em;height:1.65em}.lcd .lm{width:84px;height:84px;margin:-8px 0}.touch .lcd .lm{width:62px;height:62px;margin:-6px 0}.got-lic .lm,.touch .got-lic .lm{width:92px;height:92px;margin:-8px 0}
+@media(max-height:430px){.touch .sets .set{margin:0 0 5px;padding-block:0}.touch .sets .set button{padding-block:6px;min-height:38px}}
