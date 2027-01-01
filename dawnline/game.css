@@ -237,3 +237,4 @@ body:has(#cue.stop:not([hidden])) #tc [data-k=b]:not(.on){background:radial-grad
 #board span .lm,#near .lm,#tags .lm{width:1.35em;height:1.35em}
 @media(orientation:portrait) and (max-width:760px),(max-width:740px){.top.tb .who b{display:none}.top .who b{max-width:6em}}
 .got-lic{display:flex;align-items:center;gap:14px;font-size:20px;margin:6px 0}.got-lic .lm{width:64px;height:64px;margin:0}.touch .got-lic .lm{width:52px;height:52px}
+.lob .ln{display:flex;align-items:center;gap:8px}.lob .ln .seg{flex:1;min-width:0}.lob .ln .mn{flex:none;white-space:nowrap}.touch .lob .ln .mn{padding:6px 10px;font-size:14px}.touch .lob .ln .seg button{padding-inline:4px}
