@@ -243,3 +243,8 @@ body:has(#cue.stop:not([hidden])) #tc [data-k=b]:not(.on){background:radial-grad
 
 /* 主選單後面的車庫有霓虹字，左邊壓暗，標題才看得清楚 */
 .home::before{content:"";position:fixed;inset:0 auto 0 0;width:62vw;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(8,10,13,.88),rgba(8,10,13,.70) 55%,rgba(8,10,13,0))}
+
+/* 賽道冠軍 */
+.cmp{display:block;color:#e9c46a;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cmp b{font-size:1.25em!important}.touch .cmp{font-size:12px}.got-cmp b{color:#f4c95d}
+.ttl{display:inline-block;font-style:normal;font-weight:700;font-size:.72em;line-height:1.35;color:#2a1c04;background:linear-gradient(#f6da8a,#d29a35);border-radius:3px;padding:0 5px;margin-left:5px;vertical-align:middle;text-shadow:none;white-space:nowrap}.ttl.s{background:none;color:#f4c95d;padding:0;margin-left:3px;font-size:1em}.recs .ttl{font-size:11px}.ttls{margin-bottom:6px}.ttls .seg{overflow-x:auto}.ttls .seg button{flex:none;white-space:nowrap}
+.touch .ttls{margin-bottom:4px}.touch .ttls .seg button{min-height:30px;padding:2px 10px;font-size:13px}
