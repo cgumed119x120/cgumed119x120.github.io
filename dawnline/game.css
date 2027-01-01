@@ -278,3 +278,4 @@ body:has(#cue.stop:not([hidden])) #tc [data-k=b]:not(.on){background:radial-grad
 #tp{position:absolute}#tc [data-k=bk]{position:absolute;right:calc(100% + 12px);top:0;width:46px;height:46px;opacity:.86}#tc [data-k=bk]>.ic{width:25px;height:25px}.auto #tc [data-k=bk],#tc.auto [data-k=bk]{right:calc(100% - 52px);top:calc(var(--k) - 50px)}
 @media(max-height:620px){body:not(.touch) #board{gap:1px;font-size:13px}body:not(.touch) #board div{padding:0 8px}body:not(.touch) #board div:nth-child(n+8):not(.me):not(.hot){display:none}}
 .modal td small{display:block;color:var(--dim);font-size:12px;white-space:nowrap}
+.nod #tp [data-k=hb]{display:none}.nod #tp [data-k=n]{grid-area:1/2}.nod #tp [data-k=b]{grid-area:2/1}.nod #tp [data-k=t]{grid-area:2/2}#tc.nod [data-k=bk]{right:calc(100% - 52px);top:calc(var(--k) - 50px)}#tc.nod.auto #tp [data-k=b]{grid-area:2/2}#tc.nod.auto [data-k=bk]{right:calc(100% + 2px)}
