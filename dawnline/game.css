@@ -240,3 +240,6 @@ body:has(#cue.stop:not([hidden])) #tc [data-k=b]:not(.on){background:radial-grad
 .lob .ln{display:flex;align-items:center;gap:8px}.lob .ln .seg{flex:1;min-width:0}.lob .ln .mn{flex:none;white-space:nowrap}.touch .lob .ln .mn{padding:6px 10px;font-size:14px}.touch .lob .ln .seg button{padding-inline:4px}
 .lm{width:1.75em;height:1.75em;margin-block:-.45em}.who .lm{width:33px;height:33px}.touch .tb .who .lm{width:30px;height:30px}#board span .lm,#near .lm,#tags .lm{width:1.65em;height:1.65em}.lcd .lm{width:84px;height:84px;margin:-8px 0}.touch .lcd .lm{width:62px;height:62px;margin:-6px 0}.got-lic .lm,.touch .got-lic .lm{width:92px;height:92px;margin:-8px 0}
 @media(max-height:430px){.touch .sets .set{margin:0 0 5px;padding-block:0}.touch .sets .set button{padding-block:6px;min-height:38px}}
+
+/* 主選單後面的車庫有霓虹字，左邊壓暗，標題才看得清楚 */
+.home::before{content:"";position:fixed;inset:0 auto 0 0;width:62vw;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(8,10,13,.88),rgba(8,10,13,.70) 55%,rgba(8,10,13,0))}
